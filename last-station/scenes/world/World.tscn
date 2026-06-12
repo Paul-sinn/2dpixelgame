@@ -1,9 +1,10 @@
-[gd_scene load_steps=5 format=3]
+[gd_scene load_steps=6 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/player/Player.tscn" id="1_player"]
 [ext_resource type="PackedScene" path="res://scenes/ui/DayNightOverlay.tscn" id="2_day_night_overlay"]
 [ext_resource type="PackedScene" path="res://scenes/npcs/OldMan.tscn" id="3_old_man"]
 [ext_resource type="PackedScene" path="res://scenes/npcs/NightPassenger.tscn" id="4_night_passenger"]
+[ext_resource type="PackedScene" path="res://scenes/ui/QuestToast.tscn" id="5_quest_toast"]
 
 [node name="World" type="Node2D"]
 
@@ -16,3 +17,5 @@ position = Vector2(80, 48)
 
 [node name="NightPassenger" parent="." instance=ExtResource("4_night_passenger")]
 position = Vector2(240, 48)
+
+[node name="QuestToast" parent="." instance=ExtResource("5_quest_toast")]
