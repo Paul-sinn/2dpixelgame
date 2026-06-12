@@ -2,8 +2,23 @@
   "project": "Last Station",
   "phase": "5-quest",
   "steps": [
-    { "step": 0, "name": "quest-data-schema", "status": "pending" },
-    { "step": 1, "name": "quest-manager", "status": "pending" },
-    { "step": 2, "name": "quest-ui", "status": "pending" }
-  ]
+    {
+      "step": 0,
+      "name": "quest-data-schema",
+      "status": "completed",
+      "started_at": "2026-06-12T14:02:04+0900",
+      "summary": "퀘스트 JSON 스키마 정의, quest_strawberry_jam.json 및 items.json 작성"
+    },
+    {
+      "step": 1,
+      "name": "quest-manager",
+      "status": "pending"
+    },
+    {
+      "step": 2,
+      "name": "quest-ui",
+      "status": "pending"
+    }
+  ],
+  "created_at": "2026-06-12T14:02:04+0900"
 }
