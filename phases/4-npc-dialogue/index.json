@@ -13,7 +13,10 @@
     {
       "step": 1,
       "name": "npc-scene",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-06-12T13:58:29+0900",
+      "summary": "OldMan.tscn, NightPassenger.tscn 생성 및 World.tscn에 배치",
+      "completed_at": "2026-06-12T14:00:35+0900"
     },
     {
       "step": 2,
