@@ -2,8 +2,23 @@
   "project": "Last Station",
   "phase": "4-npc-dialogue",
   "steps": [
-    { "step": 0, "name": "npc-base", "status": "pending" },
-    { "step": 1, "name": "npc-scene", "status": "pending" },
-    { "step": 2, "name": "dialogue-json-data", "status": "pending" }
-  ]
+    {
+      "step": 0,
+      "name": "npc-base",
+      "status": "completed",
+      "started_at": "2026-06-12T13:57:16+0900",
+      "summary": "NPC 클래스 생성 — InteractableBase 상속, is_night_only 처리, DialogueManager 연동"
+    },
+    {
+      "step": 1,
+      "name": "npc-scene",
+      "status": "pending"
+    },
+    {
+      "step": 2,
+      "name": "dialogue-json-data",
+      "status": "pending"
+    }
+  ],
+  "created_at": "2026-06-12T13:57:16+0900"
 }
