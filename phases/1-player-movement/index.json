@@ -13,7 +13,10 @@
     {
       "step": 1,
       "name": "player-controller",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-06-12T09:43:06+0900",
+      "summary": "player_controller.gd — 4방향 이동(speed=80), move_and_slide, GameState 위치 동기화",
+      "completed_at": "2026-06-12T09:44:14+0900"
     },
     {
       "step": 2,
