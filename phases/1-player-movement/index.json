@@ -7,7 +7,8 @@
       "name": "player-scene",
       "status": "completed",
       "started_at": "2026-06-12T09:41:34+0900",
-      "summary": "Player.tscn 생성 — CharacterBody2D + Sprite2D + CollisionShape2D + InteractionArea"
+      "summary": "Player.tscn 생성 — CharacterBody2D + Sprite2D + CollisionShape2D + InteractionArea",
+      "completed_at": "2026-06-12T09:43:05+0900"
     },
     {
       "step": 1,
