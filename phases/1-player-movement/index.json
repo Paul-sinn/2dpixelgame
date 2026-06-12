@@ -2,8 +2,23 @@
   "project": "Last Station",
   "phase": "1-player-movement",
   "steps": [
-    { "step": 0, "name": "player-scene", "status": "pending" },
-    { "step": 1, "name": "player-controller", "status": "pending" },
-    { "step": 2, "name": "camera-follow", "status": "pending" }
-  ]
+    {
+      "step": 0,
+      "name": "player-scene",
+      "status": "completed",
+      "started_at": "2026-06-12T09:41:34+0900",
+      "summary": "Player.tscn 생성 — CharacterBody2D + Sprite2D + CollisionShape2D + InteractionArea"
+    },
+    {
+      "step": 1,
+      "name": "player-controller",
+      "status": "pending"
+    },
+    {
+      "step": 2,
+      "name": "camera-follow",
+      "status": "pending"
+    }
+  ],
+  "created_at": "2026-06-12T09:41:34+0900"
 }
