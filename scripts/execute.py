@@ -22,6 +22,11 @@ from typing import Optional
 
 ROOT = Path(__file__).resolve().parent.parent
 
+# Windows 콘솔(cp949)에서 ✓/✗/⏸ 같은 유니코드 출력이 깨지지 않도록 UTF-8 강제
+if os.name == "nt":
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
 
 @contextlib.contextmanager
 def progress_indicator(label: str):
