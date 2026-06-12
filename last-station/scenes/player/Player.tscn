@@ -8,7 +8,7 @@ size = Vector2(12, 16)
 [sub_resource type="CircleShape2D" id="CircleShape2D_interact"]
 radius = 16.0
 
-[node name="Player" type="CharacterBody2D"]
+[node name="Player" type="CharacterBody2D" groups=["player"]]
 script = ExtResource("1_player")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]

@@ -13,7 +13,9 @@
     {
       "step": 1,
       "name": "e-key-input",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-06-12T09:47:39+0900",
+      "summary": "E키 상호작용 — player_controller에 InteractionArea 연결, current_interactable 관리, Player 그룹 추가"
     },
     {
       "step": 2,
