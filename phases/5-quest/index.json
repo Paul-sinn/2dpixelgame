@@ -1,0 +1,32 @@
+{
+  "project": "Last Station",
+  "phase": "5-quest",
+  "steps": [
+    {
+      "step": 0,
+      "name": "quest-data-schema",
+      "status": "completed",
+      "started_at": "2026-06-12T14:02:04+0900",
+      "summary": "퀘스트 JSON 스키마 정의, quest_strawberry_jam.json 및 items.json 작성",
+      "completed_at": "2026-06-12T14:03:40+0900"
+    },
+    {
+      "step": 1,
+      "name": "quest-manager",
+      "status": "completed",
+      "started_at": "2026-06-12T14:03:40+0900",
+      "summary": "QuestManager 구현 — JSON 로드, start/update/complete, quest_started/completed 신호",
+      "completed_at": "2026-06-12T14:05:41+0900"
+    },
+    {
+      "step": 2,
+      "name": "quest-ui",
+      "status": "completed",
+      "started_at": "2026-06-12T14:05:42+0900",
+      "summary": "QuestToast UI 생성 — 우상단 알림, quest_started/completed 신호 수신, tween 페이드아웃",
+      "completed_at": "2026-06-12T14:08:45+0900"
+    }
+  ],
+  "created_at": "2026-06-12T14:02:04+0900",
+  "completed_at": "2026-06-12T14:08:45+0900"
+}

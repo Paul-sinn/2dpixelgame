@@ -1,0 +1,39 @@
+{
+  "project": "Last Station",
+  "phase": "2-interaction",
+  "steps": [
+    {
+      "step": 0,
+      "name": "interactable-base",
+      "status": "completed",
+      "started_at": "2026-06-12T09:45:57+0900",
+      "summary": "InteractableBase 클래스 생성 — Area2D 상속, is_player_nearby, interacted 신호",
+      "completed_at": "2026-06-12T09:47:38+0900"
+    },
+    {
+      "step": 1,
+      "name": "e-key-input",
+      "status": "completed",
+      "started_at": "2026-06-12T09:47:39+0900",
+      "summary": "E키 상호작용 — player_controller에 InteractionArea 연결, current_interactable 관리, Player 그룹 추가",
+      "completed_at": "2026-06-12T09:49:49+0900"
+    },
+    {
+      "step": 2,
+      "name": "dialogue-box-ui",
+      "status": "completed",
+      "started_at": "2026-06-12T09:49:49+0900",
+      "summary": "DialogueBox.tscn 생성 — CanvasLayer, Panel(하단), NameLabel, TextLabel, ContinueIndicator",
+      "completed_at": "2026-06-12T09:52:48+0900"
+    },
+    {
+      "step": 3,
+      "name": "dialogue-manager",
+      "status": "completed",
+      "started_at": "2026-06-12T09:52:48+0900",
+      "summary": "DialogueManager 구현 — JSON 로드, 줄 순서 진행, dialogue_started/ended 신호, register_dialogue_box 패턴, old_man.json 샘플 데이터",
+      "completed_at": "2026-06-12T13:51:36+0900"
+    }
+  ],
+  "created_at": "2026-06-12T09:45:57+0900"
+}

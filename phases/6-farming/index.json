@@ -1,0 +1,32 @@
+{
+  "project": "Last Station",
+  "phase": "6-farming",
+  "steps": [
+    {
+      "step": 0,
+      "name": "crop-data",
+      "status": "completed",
+      "started_at": "2026-06-12T14:08:56+0900",
+      "summary": "crops.json 작성 — 딸기(3일 성장, 물 필요, 3개 수확)",
+      "completed_at": "2026-06-12T14:09:58+0900"
+    },
+    {
+      "step": 1,
+      "name": "crop-system",
+      "status": "completed",
+      "started_at": "2026-06-12T14:09:58+0900",
+      "summary": "Crop 시스템 구현 — 4단계 성장, day_changed 연동, water/harvest 인터랙션",
+      "completed_at": "2026-06-12T14:12:20+0900"
+    },
+    {
+      "step": 2,
+      "name": "farming-interaction",
+      "status": "completed",
+      "started_at": "2026-06-12T14:12:21+0900",
+      "summary": "Crop 3개 배치, HUD(Day/딸기 카운터) 생성 및 World.tscn 추가",
+      "completed_at": "2026-06-12T14:14:39+0900"
+    }
+  ],
+  "created_at": "2026-06-12T14:08:56+0900",
+  "completed_at": "2026-06-12T14:14:39+0900"
+}

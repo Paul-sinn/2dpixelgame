@@ -1,0 +1,6 @@
+{
+  "items": [
+    { "id": "strawberry", "name": "딸기", "type": "crop" },
+    { "id": "strawberry_jam", "name": "딸기잼", "type": "processed" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "project": "Last Station",
+  "phase": "9-save-load",
+  "steps": [
+    { "step": 0, "name": "save-manager", "status": "pending" },
+    { "step": 1, "name": "save-triggers", "status": "pending" },
+    { "step": 2, "name": "load-game", "status": "pending" }
+  ]
+}
