@@ -13,7 +13,10 @@
     {
       "step": 1,
       "name": "crop-system",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-06-12T14:09:58+0900",
+      "summary": "Crop 시스템 구현 — 4단계 성장, day_changed 연동, water/harvest 인터랙션",
+      "completed_at": "2026-06-12T14:11:37+0900"
     },
     {
       "step": 2,
