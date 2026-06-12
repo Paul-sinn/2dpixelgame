@@ -7,7 +7,8 @@
       "name": "time-manager",
       "status": "completed",
       "started_at": "2026-06-12T13:53:18+0900",
-      "summary": "TimeManager 구현 — 4단계 자동 전환(120s), phase_changed/day_changed 신호"
+      "summary": "TimeManager 구현 — 4단계 자동 전환(120s), phase_changed/day_changed 신호",
+      "completed_at": "2026-06-12T13:54:31+0900"
     },
     {
       "step": 1,
