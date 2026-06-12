@@ -7,7 +7,8 @@
       "name": "npc-base",
       "status": "completed",
       "started_at": "2026-06-12T13:57:16+0900",
-      "summary": "NPC 클래스 생성 — InteractableBase 상속, is_night_only 처리, DialogueManager 연동"
+      "summary": "NPC 클래스 생성 — InteractableBase 상속, is_night_only 처리, DialogueManager 연동",
+      "completed_at": "2026-06-12T13:58:28+0900"
     },
     {
       "step": 1,
