@@ -1,0 +1,72 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/player/Player.tscn" id="1_player"]
+[ext_resource type="PackedScene" path="res://scenes/ui/HUD.tscn" id="2_hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/DialogueBox.tscn" id="3_dialogue"]
+[ext_resource type="PackedScene" path="res://scenes/ui/SettingsMenu.tscn" id="4_settings"]
+[ext_resource type="PackedScene" path="res://scenes/world/SceneDoor.tscn" id="5_door"]
+[ext_resource type="PackedScene" path="res://scenes/world/Bed.tscn" id="6_bed"]
+[ext_resource type="PackedScene" path="res://scenes/world/JamPantry.tscn" id="7_pantry"]
+[ext_resource type="PackedScene" path="res://scenes/world/CookingStation.tscn" id="8_cook"]
+[ext_resource type="Texture2D" path="res://assets/interior/TopDownHouse_FloorsAndWalls.png" id="9_floorwall"]
+[ext_resource type="PackedScene" path="res://scenes/ui/InventoryMenu.tscn" id="10_inventory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/QuestLog.tscn" id="11_quest_log"]
+
+[node name="HouseInterior" type="Node2D"]
+
+[node name="Background" type="Polygon2D" parent="."]
+z_index = -20
+color = Color(0.164706, 0.101961, 0.0745098, 1)
+polygon = PackedVector2Array(0, 0, 320, 0, 320, 180, 0, 180)
+
+[node name="Floor" type="Polygon2D" parent="."]
+z_index = -10
+color = Color(0.596078, 0.384314, 0.196078, 1)
+polygon = PackedVector2Array(40, 44, 280, 44, 280, 156, 40, 156)
+
+[node name="BackWall" type="Polygon2D" parent="."]
+z_index = -9
+color = Color(0.784314, 0.603922, 0.384314, 1)
+polygon = PackedVector2Array(40, 24, 280, 24, 280, 64, 40, 64)
+
+[node name="InteriorSheetPreview" type="Sprite2D" parent="."]
+z_index = -8
+texture_filter = 1
+texture = ExtResource("9_floorwall")
+position = Vector2(238, 56)
+scale = Vector2(0.35, 0.35)
+modulate = Color(1, 1, 1, 0.85)
+
+[node name="Rug" type="Polygon2D" parent="."]
+z_index = -7
+color = Color(0.545098, 0.235294, 0.117647, 1)
+polygon = PackedVector2Array(120, 100, 200, 100, 200, 134, 120, 134)
+
+[node name="Player" parent="." instance=ExtResource("1_player")]
+position = Vector2(160, 128)
+
+[node name="Bed" parent="." instance=ExtResource("6_bed")]
+position = Vector2(84, 84)
+
+[node name="JamPantry" parent="." instance=ExtResource("7_pantry")]
+position = Vector2(226, 92)
+
+[node name="CookingStation" parent="." instance=ExtResource("8_cook")]
+position = Vector2(248, 116)
+
+[node name="ExitDoor" parent="." instance=ExtResource("5_door")]
+position = Vector2(160, 154)
+target_scene = "res://scenes/world/World.tscn"
+entry_message_key = "door_exit"
+world_spawn_position = Vector2(438, 260)
+prompt_text = "Press E to Exit"
+
+[node name="HUD" parent="." instance=ExtResource("2_hud")]
+
+[node name="QuestLog" parent="." instance=ExtResource("11_quest_log")]
+
+[node name="InventoryMenu" parent="." instance=ExtResource("10_inventory")]
+
+[node name="DialogueBox" parent="." instance=ExtResource("3_dialogue")]
+
+[node name="SettingsMenu" parent="." instance=ExtResource("4_settings")]

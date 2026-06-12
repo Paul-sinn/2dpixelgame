@@ -1,0 +1,11 @@
+{
+  "npc_id": "old_man_recipe",
+  "name": "Old Man",
+  "lines": [
+    { "text": "Strawberry jam?" },
+    { "text": "Funny... my son used to ask for that all the time." },
+    { "text": "I still remember the recipe." },
+    { "text": "Fresh strawberries, a little sugar, and time." },
+    { "text": "Simple things are usually the ones we remember the longest." }
+  ]
+}

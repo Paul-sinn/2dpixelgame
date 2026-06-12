@@ -1,0 +1,7 @@
+{
+  "npc_id": "player_after_passenger",
+  "name": "Player",
+  "lines": [
+    { "text": "Where did they go...?" }
+  ]
+}

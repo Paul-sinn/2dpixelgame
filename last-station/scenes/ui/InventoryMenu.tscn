@@ -1,0 +1,88 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/InventoryMenu.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/inventory/Inventory_style_03b.png" id="2_panel"]
+
+[node name="InventoryMenu" type="CanvasLayer"]
+layer = 20
+script = ExtResource("1_script")
+
+[node name="Panel" type="TextureRect" parent="."]
+texture_filter = 1
+offset_left = 58.0
+offset_top = 22.0
+offset_right = 261.0
+offset_bottom = 158.0
+texture = ExtResource("2_panel")
+
+[node name="TitleLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 5.0
+offset_right = 108.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(0.223529, 0.105882, 0.0392157, 1)
+theme_override_font_sizes/font_size = 8
+text = "Inventory"
+
+[node name="MoneyLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 124.0
+offset_top = 5.0
+offset_right = 196.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(0.223529, 0.105882, 0.0392157, 1)
+theme_override_font_sizes/font_size = 8
+text = "Coins: 0"
+horizontal_alignment = 2
+
+[node name="SeedsLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 34.0
+offset_right = 78.0
+offset_bottom = 45.0
+theme_override_colors/font_color = Color(0.223529, 0.105882, 0.0392157, 1)
+theme_override_font_sizes/font_size = 8
+text = "Seeds x3"
+
+[node name="BerriesLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 34.0
+offset_right = 191.0
+offset_bottom = 45.0
+theme_override_colors/font_color = Color(0.223529, 0.105882, 0.0392157, 1)
+theme_override_font_sizes/font_size = 8
+text = "Strawberries x0"
+
+[node name="SugarLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 55.0
+offset_right = 78.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(0.223529, 0.105882, 0.0392157, 1)
+theme_override_font_sizes/font_size = 8
+text = "Sugar x0"
+
+[node name="JamLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 55.0
+offset_right = 191.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(0.223529, 0.105882, 0.0392157, 1)
+theme_override_font_sizes/font_size = 8
+text = "Jam x0"
+
+[node name="HintLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 181.0
+offset_top = 119.0
+offset_right = 196.0
+offset_bottom = 130.0
+theme_override_colors/font_color = Color(0.415686, 0.211765, 0.0705882, 1)
+theme_override_font_sizes/font_size = 8
+text = "I"
+horizontal_alignment = 1

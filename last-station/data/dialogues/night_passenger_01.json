@@ -1,9 +1,10 @@
 {
   "npc_id": "night_passenger_01",
-  "name": "낯선 승객",
+  "name": "Mysterious Passenger",
   "lines": [
-    { "text": "...이 역에 사람이 있을 줄 몰랐어요." },
-    { "text": "잠깐 들렀어요. 오래 있을 순 없어서." },
-    { "text": "한 가지 부탁이 있어요. 딸기잼... 혹시 구할 수 있을까요? 어릴 때 아버지가 만들어줬거든요." }
+    { "text": "Excuse me... is this station still open?" },
+    { "text": "I know this is strange, but could you find me some strawberry jam?" },
+    { "text": "I suddenly remembered the taste I loved when I was little." },
+    { "text": "It feels like I have been wanting to taste it for a very long time." }
   ]
 }

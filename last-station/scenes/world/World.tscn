@@ -1,38 +1,204 @@
-[gd_scene load_steps=9 format=3]
+[gd_scene load_steps=24 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/player/Player.tscn" id="1_player"]
 [ext_resource type="PackedScene" path="res://scenes/ui/DayNightOverlay.tscn" id="2_day_night_overlay"]
 [ext_resource type="PackedScene" path="res://scenes/npcs/OldMan.tscn" id="3_old_man"]
 [ext_resource type="PackedScene" path="res://scenes/npcs/NightPassenger.tscn" id="4_night_passenger"]
-[ext_resource type="PackedScene" path="res://scenes/ui/QuestToast.tscn" id="5_quest_toast"]
+[ext_resource type="PackedScene" path="res://scenes/ui/QuestPopup.tscn" id="5_quest_popup"]
 [ext_resource type="PackedScene" path="res://scenes/world/Crop.tscn" id="6_crop"]
 [ext_resource type="PackedScene" path="res://scenes/ui/HUD.tscn" id="7_hud"]
 [ext_resource type="PackedScene" path="res://scenes/train/Train.tscn" id="8_train"]
+[ext_resource type="PackedScene" path="res://scenes/ui/DialogueBox.tscn" id="9_dialogue_box"]
+[ext_resource type="PackedScene" path="res://scenes/npcs/Stationmaster.tscn" id="10_stationmaster"]
+[ext_resource type="PackedScene" path="res://scenes/world/JamPantry.tscn" id="11_jam_pantry"]
+[ext_resource type="PackedScene" path="res://scenes/world/PixelTree.tscn" id="12_tree"]
+[ext_resource type="PackedScene" path="res://scenes/world/PixelBush.tscn" id="13_bush"]
+[ext_resource type="PackedScene" path="res://scenes/ui/SettingsMenu.tscn" id="14_settings"]
+[ext_resource type="PackedScene" path="res://scenes/world/CookingStation.tscn" id="15_cook"]
+[ext_resource type="PackedScene" path="res://scenes/world/DutyObject.tscn" id="16_duty"]
+[ext_resource type="PackedScene" path="res://scenes/world/VillageShop.tscn" id="17_shop"]
+[ext_resource type="Texture2D" path="res://assets/pixelwood/Houses/Houses/1.png" id="18_lodging"]
+[ext_resource type="PackedScene" path="res://scenes/world/SceneDoor.tscn" id="19_door"]
+[ext_resource type="Script" path="res://scripts/systems/npc_patrol.gd" id="20_patrol"]
+[ext_resource type="Script" path="res://scripts/world/world.gd" id="21_world"]
+[ext_resource type="PackedScene" path="res://scenes/ui/InventoryMenu.tscn" id="22_inventory"]
+[ext_resource type="PackedScene" path="res://scenes/ui/QuestLog.tscn" id="23_quest_log"]
 
 [node name="World" type="Node2D"]
+script = ExtResource("21_world")
+
+[node name="Ground" type="Polygon2D" parent="."]
+z_index = -20
+color = Color(0.462745, 0.705882, 0.321569, 1)
+polygon = PackedVector2Array(0, 0, 640, 0, 640, 360, 0, 360)
+
+[node name="GrassDarkPatchA" type="Polygon2D" parent="."]
+z_index = -19
+color = Color(0.360784, 0.607843, 0.25098, 1)
+polygon = PackedVector2Array(0, 72, 74, 72, 74, 360, 0, 360)
+
+[node name="GrassDarkPatchB" type="Polygon2D" parent="."]
+z_index = -19
+color = Color(0.403922, 0.65098, 0.278431, 1)
+polygon = PackedVector2Array(430, 44, 640, 44, 640, 360, 430, 360)
+
+[node name="StationPlatform" type="Polygon2D" parent="."]
+z_index = -10
+color = Color(0.545098, 0.368627, 0.235294, 1)
+polygon = PackedVector2Array(0, 12, 320, 12, 320, 44, 0, 44)
+
+[node name="Path" type="Polygon2D" parent="."]
+z_index = -9
+color = Color(0.737255, 0.576471, 0.356863, 1)
+polygon = PackedVector2Array(34, 44, 106, 44, 106, 180, 34, 180)
+
+[node name="CropPatch" type="Polygon2D" parent="."]
+z_index = -8
+color = Color(0.329412, 0.223529, 0.137255, 1)
+polygon = PackedVector2Array(34, 104, 104, 104, 104, 138, 34, 138)
+
+[node name="LodgingFloor" type="Polygon2D" parent="."]
+z_index = -8
+color = Color(0.737255, 0.576471, 0.356863, 1)
+polygon = PackedVector2Array(382, 214, 492, 214, 492, 284, 382, 284)
+
+[node name="LodgingHouse" type="Sprite2D" parent="."]
+z_index = -5
+texture_filter = 1
+texture = ExtResource("18_lodging")
+position = Vector2(438, 211)
+scale = Vector2(0.9, 0.9)
+
+[node name="LodgingPath" type="Polygon2D" parent="."]
+z_index = -9
+color = Color(0.737255, 0.576471, 0.356863, 1)
+polygon = PackedVector2Array(92, 138, 420, 138, 420, 320, 92, 320)
+
+[node name="StationSign" type="Polygon2D" parent="."]
+z_index = -6
+color = Color(0.282353, 0.141176, 0.0705882, 1)
+polygon = PackedVector2Array(188, 24, 232, 24, 232, 36, 188, 36)
+
+[node name="StationSignFace" type="Polygon2D" parent="."]
+z_index = -5
+color = Color(0.956863, 0.823529, 0.552941, 1)
+polygon = PackedVector2Array(191, 27, 229, 27, 229, 33, 191, 33)
+
+[node name="TreeLeftTop" parent="." instance=ExtResource("12_tree")]
+position = Vector2(26, 68)
+
+[node name="TreeLeftBottom" parent="." instance=ExtResource("12_tree")]
+position = Vector2(18, 144)
+scale = Vector2(0.9, 0.9)
+
+[node name="TreeRightTop" parent="." instance=ExtResource("12_tree")]
+position = Vector2(286, 76)
+
+[node name="TreeRightBottom" parent="." instance=ExtResource("12_tree")]
+position = Vector2(272, 150)
+scale = Vector2(1.1, 1.1)
+
+[node name="TreeVillageEdge" parent="." instance=ExtResource("12_tree")]
+position = Vector2(134, 146)
+scale = Vector2(0.85, 0.85)
+
+[node name="BushA" parent="." instance=ExtResource("13_bush")]
+position = Vector2(126, 82)
+
+[node name="BushB" parent="." instance=ExtResource("13_bush")]
+position = Vector2(206, 64)
+
+[node name="BushC" parent="." instance=ExtResource("13_bush")]
+position = Vector2(302, 126)
+
+[node name="BushD" parent="." instance=ExtResource("13_bush")]
+position = Vector2(116, 126)
 
 [node name="Player" parent="." instance=ExtResource("1_player")]
+position = Vector2(438, 292)
 
 [node name="DayNightOverlay" parent="." instance=ExtResource("2_day_night_overlay")]
 
 [node name="OldMan" parent="." instance=ExtResource("3_old_man")]
-position = Vector2(80, 48)
+position = Vector2(330, 220)
+
+[node name="Stationmaster" parent="." instance=ExtResource("10_stationmaster")]
+position = Vector2(156, 36)
 
 [node name="NightPassenger" parent="." instance=ExtResource("4_night_passenger")]
 position = Vector2(240, 48)
 
-[node name="QuestToast" parent="." instance=ExtResource("5_quest_toast")]
+[node name="OldManPatrol" type="Node" parent="." node_paths=PackedStringArray("target_path")]
+script = ExtResource("20_patrol")
+target_path = NodePath("../OldMan")
+speed = 12.0
+wait_time = 1.5
+
+[node name="OldManPointA" type="Marker2D" parent="OldManPatrol"]
+position = Vector2(330, 220)
+
+[node name="OldManPointB" type="Marker2D" parent="OldManPatrol"]
+position = Vector2(300, 245)
+
+[node name="OldManPointC" type="Marker2D" parent="OldManPatrol"]
+position = Vector2(342, 262)
+
+[node name="StationmasterPatrol" type="Node" parent="." node_paths=PackedStringArray("target_path")]
+script = ExtResource("20_patrol")
+target_path = NodePath("../Stationmaster")
+speed = 14.0
+wait_time = 1.0
+
+[node name="StationPointA" type="Marker2D" parent="StationmasterPatrol"]
+position = Vector2(156, 36)
+
+[node name="StationPointB" type="Marker2D" parent="StationmasterPatrol"]
+position = Vector2(214, 36)
+
+[node name="StationPointC" type="Marker2D" parent="StationmasterPatrol"]
+position = Vector2(130, 36)
+
+[node name="QuestPopup" parent="." instance=ExtResource("5_quest_popup")]
 
 [node name="Crop1" parent="." instance=ExtResource("6_crop")]
-position = Vector2(48, 120)
+position = Vector2(398, 310)
 
 [node name="Crop2" parent="." instance=ExtResource("6_crop")]
-position = Vector2(68, 120)
+position = Vector2(420, 310)
 
 [node name="Crop3" parent="." instance=ExtResource("6_crop")]
-position = Vector2(88, 120)
+position = Vector2(442, 310)
 
 [node name="Train" parent="." instance=ExtResource("8_train")]
 position = Vector2(264, 24)
 
+[node name="VillageShop" parent="." instance=ExtResource("17_shop")]
+position = Vector2(288, 212)
+
+[node name="LodgingDoor" parent="." instance=ExtResource("19_door")]
+position = Vector2(438, 244)
+target_scene = "res://scenes/world/HouseInterior.tscn"
+entry_message_key = "door_enter"
+prompt_text = "Press E to Enter"
+
+[node name="PlatformLights" parent="." instance=ExtResource("16_duty")]
+position = Vector2(218, 36)
+duty_id = "platform_lights"
+
+[node name="WaitingRoom" parent="." instance=ExtResource("16_duty")]
+position = Vector2(110, 36)
+duty_id = "waiting_room"
+
+[node name="StationLogbook" parent="." instance=ExtResource("16_duty")]
+position = Vector2(140, 36)
+duty_id = "logbook"
+
 [node name="HUD" parent="." instance=ExtResource("7_hud")]
+
+[node name="QuestLog" parent="." instance=ExtResource("23_quest_log")]
+
+[node name="InventoryMenu" parent="." instance=ExtResource("22_inventory")]
+
+[node name="DialogueBox" parent="." instance=ExtResource("9_dialogue_box")]
+
+[node name="SettingsMenu" parent="." instance=ExtResource("14_settings")]

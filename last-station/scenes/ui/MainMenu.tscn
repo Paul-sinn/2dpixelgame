@@ -1,0 +1,94 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/MainMenu.gd" id="1_main_menu"]
+[ext_resource type="PackedScene" path="res://scenes/ui/SettingsMenu.tscn" id="2_settings"]
+[ext_resource type="PackedScene" path="res://scenes/world/PixelTree.tscn" id="3_tree"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.956863, 0.823529, 0.552941, 0.97)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.282353, 0.141176, 0.0705882, 1)
+
+[node name="MainMenu" type="CanvasLayer"]
+script = ExtResource("1_main_menu")
+
+[node name="Background" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.313725, 0.560784, 0.290196, 1)
+
+[node name="Platform" type="Polygon2D" parent="."]
+color = Color(0.545098, 0.368627, 0.235294, 1)
+polygon = PackedVector2Array(0, 130, 320, 130, 320, 180, 0, 180)
+
+[node name="TreeA" parent="." instance=ExtResource("3_tree")]
+position = Vector2(36, 118)
+scale = Vector2(1.1, 1.1)
+
+[node name="TreeB" parent="." instance=ExtResource("3_tree")]
+position = Vector2(284, 116)
+
+[node name="Panel" type="PanelContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -112.0
+offset_top = -54.0
+offset_right = 112.0
+offset_bottom = 54.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Margin" type="MarginContainer" parent="Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.329412, 0.145098, 0.0588235, 1)
+theme_override_font_sizes/font_size = 16
+text = "Last Station"
+horizontal_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.172549, 0.0901961, 0.0352941, 1)
+theme_override_font_sizes/font_size = 8
+text = "A quiet station waits."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ButtonRow" type="HBoxContainer" parent="Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="PlayButton" type="Button" parent="Panel/Margin/VBox/ButtonRow"]
+custom_minimum_size = Vector2(72, 24)
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Play"
+
+[node name="SettingsButton" type="Button" parent="Panel/Margin/VBox/ButtonRow"]
+custom_minimum_size = Vector2(72, 24)
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Settings"
+
+[node name="SettingsMenu" parent="." instance=ExtResource("2_settings")]

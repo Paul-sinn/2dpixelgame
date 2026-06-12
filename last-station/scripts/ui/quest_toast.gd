@@ -1,4 +1,4 @@
-# 퀘스트 알림 토스트 — 우상단에 시작/완료 메시지를 띄우고 페이드아웃
+﻿# 퀘스트 알림 토스트 — 우상단에 시작/완료 메시지를 띄우고 페이드아웃
 extends CanvasLayer
 
 const FADE_IN_DURATION: float = 0.2

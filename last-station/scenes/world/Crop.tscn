@@ -1,6 +1,7 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=4 format=3]
 
 [ext_resource type="Script" path="res://scripts/systems/crop.gd" id="1_crop"]
+[ext_resource type="PackedScene" path="res://scenes/ui/InteractionPrompt.tscn" id="2_prompt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_crop"]
 size = Vector2(16, 16)
@@ -10,8 +11,12 @@ script = ExtResource("1_crop")
 interactable_id = "crop_strawberry"
 crop_id = "strawberry"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-modulate = Color(0.545098, 0.368627, 0.235294, 1)
+[node name="Visual" type="Polygon2D" parent="."]
+color = Color(1, 1, 1, 1)
+polygon = PackedVector2Array(-6, -6, 6, -6, 6, 6, -6, 6)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource("RectangleShape2D_crop")
+
+[node name="InteractionPrompt" parent="." instance=ExtResource("2_prompt")]
+prompt_text = "Press E to Inspect"

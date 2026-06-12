@@ -1,6 +1,7 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=4 format=3]
 
-[ext_resource type="Script" path="res://scripts/interactables/npc.gd" id="1_npc"]
+[ext_resource type="Script" path="res://scripts/interactables/old_man.gd" id="1_npc"]
+[ext_resource type="PackedScene" path="res://scenes/ui/InteractionPrompt.tscn" id="2_prompt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
 size = Vector2(12, 16)
@@ -11,8 +12,24 @@ npc_id = "old_man"
 display_name = "마을 노인"
 is_night_only = false
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-modulate = Color(0.545098, 0.368627, 0.235294, 1)
+[node name="Body" type="Polygon2D" parent="."]
+color = Color(0.545098, 0.368627, 0.235294, 1)
+polygon = PackedVector2Array(-5, -8, 5, -8, 5, 8, -5, 8)
+
+[node name="CoatShade" type="Polygon2D" parent="."]
+color = Color(0.329412, 0.196078, 0.105882, 1)
+polygon = PackedVector2Array(-5, 0, 5, 0, 5, 8, -5, 8)
+
+[node name="Head" type="Polygon2D" parent="."]
+color = Color(0.933333, 0.792157, 0.611765, 1)
+polygon = PackedVector2Array(-4, -15, 4, -15, 4, -8, -4, -8)
+
+[node name="Hat" type="Polygon2D" parent="."]
+color = Color(0.247059, 0.156863, 0.0901961, 1)
+polygon = PackedVector2Array(-6, -16, 6, -16, 6, -13, -6, -13)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource("RectangleShape2D_body")
+
+[node name="InteractionPrompt" parent="." instance=ExtResource("2_prompt")]
+prompt_text = "Press E to Talk"

@@ -7,3 +7,9 @@ tsconfig.tsbuildinfo
 # phase execution outputs
 phases/**/phase*-output.json
 phases/**/step*-output.json
+
+# Godot generated cache
+last-station/.godot/
+
+# local source asset-pack folder copied into last-station/assets/
+Pixelwood Valley 1.0 Free Version/

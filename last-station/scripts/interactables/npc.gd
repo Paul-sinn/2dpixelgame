@@ -1,6 +1,6 @@
-# NPC 기반 클래스 — 대화 가능한 마을 주민·밤 승객이 사용
+﻿# NPC 기반 클래스 — 대화 가능한 마을 주민·밤 승객이 사용
 class_name NPC
-extends InteractableBase
+extends "res://scripts/interactables/interactable_base.gd"
 
 # data/dialogues/{npc_id}.json 로드 시 사용하는 식별자
 @export var npc_id: String = ""
@@ -13,8 +13,9 @@ extends InteractableBase
 
 
 func _ready() -> void:
-	super._ready()
+	super()
 	interactable_id = npc_id
+	prompt_text = "Press E to Talk"
 	if is_night_only:
 		TimeManager.phase_changed.connect(_on_phase_changed)
 		visible = TimeManager.current_phase == TimeManager.Phase.NIGHT

@@ -1,4 +1,4 @@
-# 시간 단계에 따라 화면 색조를 바꾸는 오버레이 — TimeManager.phase_changed 구독
+﻿# 시간 단계에 따라 화면 색조를 바꾸는 오버레이 — TimeManager.phase_changed 구독
 extends CanvasLayer
 
 # 단계 전환 시 색상 보간 시간 (초)

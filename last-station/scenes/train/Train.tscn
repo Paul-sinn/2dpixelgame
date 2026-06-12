@@ -5,5 +5,18 @@
 [node name="Train" type="Node2D"]
 script = ExtResource("1_train_arrival")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-modulate = Color(0.333333, 0.333333, 0.333333, 1)
+[node name="Body" type="Polygon2D" parent="."]
+color = Color(0.176471, 0.176471, 0.211765, 1)
+polygon = PackedVector2Array(-36, -10, 36, -10, 36, 10, -36, 10)
+
+[node name="Window1" type="Polygon2D" parent="."]
+color = Color(0.784314, 0.658824, 0.913725, 1)
+polygon = PackedVector2Array(-26, -6, -16, -6, -16, 2, -26, 2)
+
+[node name="Window2" type="Polygon2D" parent="."]
+color = Color(0.784314, 0.658824, 0.913725, 1)
+polygon = PackedVector2Array(-8, -6, 2, -6, 2, 2, -8, 2)
+
+[node name="Window3" type="Polygon2D" parent="."]
+color = Color(0.784314, 0.658824, 0.913725, 1)
+polygon = PackedVector2Array(10, -6, 20, -6, 20, 2, 10, 2)

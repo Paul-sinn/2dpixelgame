@@ -1,6 +1,7 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=4 format=3]
 
 [ext_resource type="Script" path="res://scripts/interactables/night_passenger.gd" id="1_npc"]
+[ext_resource type="PackedScene" path="res://scenes/ui/InteractionPrompt.tscn" id="2_prompt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
 size = Vector2(12, 16)
@@ -11,8 +12,24 @@ npc_id = "night_passenger_01"
 display_name = "낯선 승객"
 is_night_only = true
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-modulate = Color(0.784314, 0.658824, 0.913725, 1)
+[node name="Body" type="Polygon2D" parent="."]
+color = Color(0.784314, 0.658824, 0.913725, 1)
+polygon = PackedVector2Array(-5, -8, 5, -8, 5, 8, -5, 8)
+
+[node name="CoatShadow" type="Polygon2D" parent="."]
+color = Color(0.52549, 0.419608, 0.682353, 1)
+polygon = PackedVector2Array(-5, 0, 5, 0, 5, 8, -5, 8)
+
+[node name="Head" type="Polygon2D" parent="."]
+color = Color(0.901961, 0.858824, 0.960784, 1)
+polygon = PackedVector2Array(-4, -15, 4, -15, 4, -8, -4, -8)
+
+[node name="Glow" type="Polygon2D" parent="."]
+color = Color(0.784314, 0.658824, 0.913725, 0.25)
+polygon = PackedVector2Array(-8, -17, 8, -17, 8, 10, -8, 10)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource("RectangleShape2D_body")
+
+[node name="InteractionPrompt" parent="." instance=ExtResource("2_prompt")]
+prompt_text = "Press E to Talk"

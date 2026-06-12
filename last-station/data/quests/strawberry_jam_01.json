@@ -1,0 +1,21 @@
+{
+  "id": "strawberry_jam_01",
+  "title": "A Taste From Long Ago",
+  "description": "A mysterious passenger wants strawberry jam.",
+  "giver_npc": "night_passenger_01",
+  "steps": [
+    {
+      "step_id": "find_jam",
+      "description": "Find strawberry jam around the station.",
+      "required_item": "strawberry_jam",
+      "required_count": 1
+    },
+    {
+      "step_id": "return_to_passenger",
+      "description": "Return to the mysterious passenger.",
+      "required_item": "strawberry_jam_delivered",
+      "required_count": 1
+    }
+  ],
+  "reward": { "type": "story_hint", "value": "old_man_connection_01" }
+}

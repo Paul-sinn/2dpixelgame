@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/interactables/village_shop.gd" id="1_shop"]
+[ext_resource type="PackedScene" path="res://scenes/ui/InteractionPrompt.tscn" id="2_prompt"]
+[ext_resource type="Texture2D" path="res://assets/pixelwood/Houses/Shops/1.png" id="3_shop"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_shop"]
+size = Vector2(26, 20)
+
+[node name="VillageShop" type="Area2D"]
+script = ExtResource("1_shop")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("3_shop")
+offset = Vector2(0, -24)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_shop")
+
+[node name="InteractionPrompt" parent="." instance=ExtResource("2_prompt")]
+prompt_text = "Press E to Buy"

@@ -1,0 +1,7 @@
+{
+  "npc_id": "player_after_passenger",
+  "name": "주인공",
+  "lines": [
+    { "text": "어디로 간 거지...?" }
+  ]
+}

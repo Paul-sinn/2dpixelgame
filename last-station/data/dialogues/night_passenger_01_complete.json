@@ -1,0 +1,10 @@
+{
+  "npc_id": "night_passenger_01_complete",
+  "name": "Mysterious Passenger",
+  "lines": [
+    { "text": "Yes... this is it." },
+    { "text": "I thought I had forgotten this taste." },
+    { "text": "Someone used to make this for me every morning." },
+    { "text": "Thank you. I think I can rest a little easier now." }
+  ]
+}

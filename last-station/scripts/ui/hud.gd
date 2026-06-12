@@ -1,23 +1,30 @@
-# 상단 HUD — 현재 날짜·시간대와 수확한 딸기 개수 표시
-extends CanvasLayer
+﻿extends CanvasLayer
 
-@onready var day_label: Label = $TopBar/DayLabel
-@onready var strawberry_label: Label = $TopBar/StrawberryLabel
+@onready var day_label: Label = $Panel/Margin/VBox/DayLabel
+@onready var clock_label: Label = $ClockPanel/Margin/ClockLabel
 
-# 딸기 카운터는 전용 신호가 없어 값이 바뀔 때만 레이블을 갱신한다
-var _last_strawberry_count: int = -1
+var _last_clock_text: String = ""
+
+var _phase_names: Dictionary = {
+	TimeManager.Phase.MORNING: "phase_morning",
+	TimeManager.Phase.AFTERNOON: "phase_afternoon",
+	TimeManager.Phase.EVENING: "phase_evening",
+	TimeManager.Phase.NIGHT: "phase_night",
+}
 
 
 func _ready() -> void:
 	TimeManager.phase_changed.connect(_on_phase_changed)
 	TimeManager.day_changed.connect(_on_day_changed)
-	_update_day_label()
+	LocalizationManager.language_changed.connect(_on_language_changed)
+	_update_all()
 
 
 func _process(_delta: float) -> void:
-	if GameState.strawberry_count != _last_strawberry_count:
-		_last_strawberry_count = GameState.strawberry_count
-		strawberry_label.text = "🍓 %d" % _last_strawberry_count
+	var clock_text: String = TimeManager.get_clock_text()
+	if clock_text != _last_clock_text:
+		_last_clock_text = clock_text
+		clock_label.text = clock_text
 
 
 func _on_phase_changed(_new_phase: TimeManager.Phase) -> void:
@@ -28,5 +35,18 @@ func _on_day_changed(_new_day: int) -> void:
 	_update_day_label()
 
 
+func _update_all() -> void:
+	_update_day_label()
+	clock_label.text = TimeManager.get_clock_text()
+
+
 func _update_day_label() -> void:
-	day_label.text = "Day %d · %s" % [GameState.current_day, TimeManager.get_phase_name()]
+	day_label.text = "%s %d - %s" % [
+		LocalizationManager.text("day"),
+		GameState.current_day,
+		LocalizationManager.text(_phase_names[TimeManager.current_phase]),
+	]
+
+
+func _on_language_changed(_language_code: String) -> void:
+	_update_all()

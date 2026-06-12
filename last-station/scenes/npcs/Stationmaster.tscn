@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/interactables/npc.gd" id="1_npc"]
+[ext_resource type="PackedScene" path="res://scenes/ui/InteractionPrompt.tscn" id="2_prompt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(12, 16)
+
+[node name="Stationmaster" type="Area2D"]
+script = ExtResource("1_npc")
+npc_id = "stationmaster"
+display_name = "Stationmaster"
+is_night_only = false
+
+[node name="Body" type="Polygon2D" parent="."]
+color = Color(0.176471, 0.176471, 0.211765, 1)
+polygon = PackedVector2Array(-5, -8, 5, -8, 5, 8, -5, 8)
+
+[node name="UniformTrim" type="Polygon2D" parent="."]
+color = Color(0.941176, 0.752941, 0.376471, 1)
+polygon = PackedVector2Array(-4, -3, 4, -3, 4, -1, -4, -1)
+
+[node name="Head" type="Polygon2D" parent="."]
+color = Color(0.878431, 0.741176, 0.568627, 1)
+polygon = PackedVector2Array(-4, -15, 4, -15, 4, -8, -4, -8)
+
+[node name="Cap" type="Polygon2D" parent="."]
+color = Color(0.545098, 0.368627, 0.235294, 1)
+polygon = PackedVector2Array(-6, -16, 6, -16, 6, -13, -6, -13)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_body")
+
+[node name="InteractionPrompt" parent="." instance=ExtResource("2_prompt")]
+prompt_text = "Press E to Talk"

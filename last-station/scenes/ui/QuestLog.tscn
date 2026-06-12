@@ -1,0 +1,68 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/QuestLog.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/inventory/Inventory_style_02b.png" id="2_panel"]
+
+[node name="QuestLog" type="CanvasLayer"]
+layer = 19
+script = ExtResource("1_script")
+
+[node name="Panel" type="TextureRect" parent="."]
+texture_filter = 1
+offset_left = 58.0
+offset_top = 32.0
+offset_right = 261.0
+offset_bottom = 149.0
+texture = ExtResource("2_panel")
+
+[node name="TitleLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 5.0
+offset_right = 120.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(0.223529, 0.105882, 0.0392157, 1)
+theme_override_font_sizes/font_size = 8
+text = "Quest Log"
+
+[node name="QuestTitleLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 32.0
+offset_right = 190.0
+offset_bottom = 45.0
+theme_override_colors/font_color = Color(0.223529, 0.105882, 0.0392157, 1)
+theme_override_font_sizes/font_size = 8
+text = "No active quest"
+
+[node name="StatusLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 50.0
+offset_right = 190.0
+offset_bottom = 63.0
+theme_override_colors/font_color = Color(0.415686, 0.211765, 0.0705882, 1)
+theme_override_font_sizes/font_size = 8
+text = "In Progress"
+
+[node name="ObjectiveLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 72.0
+offset_right = 190.0
+offset_bottom = 96.0
+theme_override_colors/font_color = Color(0.223529, 0.105882, 0.0392157, 1)
+theme_override_font_sizes/font_size = 8
+text = "Objective: Plant and water strawberries"
+autowrap_mode = 2
+
+[node name="HintLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 118.0
+offset_top = 101.0
+offset_right = 194.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(0.415686, 0.211765, 0.0705882, 1)
+theme_override_font_sizes/font_size = 8
+text = "Press Q to close"
+horizontal_alignment = 2

@@ -1,0 +1,12 @@
+{
+  "npc_id": "stationmaster",
+  "name": "Stationmaster",
+  "lines": [
+    { "text": "Your shift starts at 9 PM and ends at 5 AM." },
+    { "text": "Before any train arrives, check the platform lights." },
+    { "text": "Keep the waiting room clean." },
+    { "text": "If a passenger gets off, greet them kindly." },
+    { "text": "And one more thing..." },
+    { "text": "Do not ask too many questions." }
+  ]
+}

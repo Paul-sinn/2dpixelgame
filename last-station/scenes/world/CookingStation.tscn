@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/interactables/cooking_station.gd" id="1_cook"]
+[ext_resource type="PackedScene" path="res://scenes/ui/InteractionPrompt.tscn" id="2_prompt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cook"]
+size = Vector2(18, 14)
+
+[node name="CookingStation" type="Area2D"]
+script = ExtResource("1_cook")
+
+[node name="Counter" type="Polygon2D" parent="."]
+color = Color(0.282353, 0.141176, 0.0705882, 1)
+polygon = PackedVector2Array(-11, -7, 11, -7, 11, 7, -11, 7)
+
+[node name="Pot" type="Polygon2D" parent="."]
+color = Color(0.188235, 0.188235, 0.211765, 1)
+polygon = PackedVector2Array(-5, -9, 5, -9, 5, -1, -5, -1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_cook")
+
+[node name="InteractionPrompt" parent="." instance=ExtResource("2_prompt")]
+prompt_text = "Press E to Cook"

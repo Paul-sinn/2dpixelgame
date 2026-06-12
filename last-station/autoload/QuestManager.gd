@@ -1,4 +1,4 @@
-extends Node
+﻿extends Node
 ## 퀘스트 수락·진행·완료 상태를 관리하는 싱글톤 (Autoload)
 
 # 퀘스트 시작 신호 (구독자: HUD, 토스트 UI 등)
@@ -7,11 +7,18 @@ signal quest_started(quest_id: String)
 # 퀘스트 완료 신호 (구독자: HUD, 토스트 UI 등)
 signal quest_completed(quest_id: String)
 
+signal quest_updated(quest_id: String)
+
 # 진행 중 퀘스트 {quest_id: {"data": Dictionary, "current_step": int}}
 var active_quests: Dictionary = {}
 
 # 완료된 퀘스트 ID 목록
 var completed_quests: Array[String] = []
+
+
+func reset_for_new_game() -> void:
+	active_quests.clear()
+	completed_quests.clear()
 
 
 # 퀘스트 수락 — JSON 로드 후 step 0부터 진행 시작
@@ -26,6 +33,7 @@ func start_quest(quest_id: String) -> void:
 		"current_step": 0,
 	}
 	quest_started.emit(quest_id)
+	quest_updated.emit(quest_id)
 
 
 # 퀘스트 진행 — 현재 step의 조건(required_item, required_count)과 비교
@@ -43,6 +51,7 @@ func update_quest(quest_id: String, item_id: String, count: int) -> void:
 	if count < int(step.get("required_count", 0)):
 		return
 	quest["current_step"] = current_step + 1
+	quest_updated.emit(quest_id)
 	if quest["current_step"] >= steps.size():
 		complete_quest(quest_id)
 
@@ -54,6 +63,13 @@ func complete_quest(quest_id: String) -> void:
 	active_quests.erase(quest_id)
 	completed_quests.append(quest_id)
 	quest_completed.emit(quest_id)
+	quest_updated.emit(quest_id)
+
+
+func get_current_step(quest_id: String) -> int:
+	if not is_quest_active(quest_id):
+		return -1
+	return int(active_quests[quest_id].get("current_step", 0))
 
 
 func is_quest_active(quest_id: String) -> bool:

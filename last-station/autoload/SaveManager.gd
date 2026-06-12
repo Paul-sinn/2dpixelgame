@@ -1,4 +1,4 @@
-extends Node
+﻿extends Node
 ## user://save.json 저장/불러오기 싱글톤 (Autoload)
 
 # 저장 파일 경로 (단일 파일)

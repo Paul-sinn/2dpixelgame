@@ -1,0 +1,95 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/SettingsMenu.gd" id="1_settings"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.956863, 0.823529, 0.552941, 0.98)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.282353, 0.141176, 0.0705882, 1)
+
+[node name="SettingsMenu" type="CanvasLayer"]
+visible = false
+process_mode = 3
+script = ExtResource("1_settings")
+
+[node name="Dim" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+color = Color(0, 0, 0, 0.35)
+
+[node name="Panel" type="PanelContainer" parent="Dim"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -78.0
+offset_top = -58.0
+offset_right = 78.0
+offset_bottom = 58.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Margin" type="MarginContainer" parent="Dim/Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="VBox" type="VBoxContainer" parent="Dim/Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TitleLabel" type="Label" parent="Dim/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.329412, 0.145098, 0.0588235, 1)
+theme_override_font_sizes/font_size = 10
+text = "Settings"
+horizontal_alignment = 1
+
+[node name="TabContainer" type="TabContainer" parent="Dim/Panel/Margin/VBox"]
+custom_minimum_size = Vector2(132, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+
+[node name="Language" type="Control" parent="Dim/Panel/Margin/VBox/TabContainer"]
+layout_mode = 2
+
+[node name="Margin" type="MarginContainer" parent="Dim/Panel/Margin/VBox/TabContainer/Language"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="VBox" type="VBoxContainer" parent="Dim/Panel/Margin/VBox/TabContainer/Language/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="LanguageLabel" type="Label" parent="Dim/Panel/Margin/VBox/TabContainer/Language/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.172549, 0.0901961, 0.0352941, 1)
+theme_override_font_sizes/font_size = 8
+text = "Language"
+
+[node name="LanguageOptions" type="OptionButton" parent="Dim/Panel/Margin/VBox/TabContainer/Language/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+
+[node name="CloseButton" type="Button" parent="Dim/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 8
+text = "Close"
