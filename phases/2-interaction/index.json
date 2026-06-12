@@ -7,7 +7,8 @@
       "name": "interactable-base",
       "status": "completed",
       "started_at": "2026-06-12T09:45:57+0900",
-      "summary": "InteractableBase 클래스 생성 — Area2D 상속, is_player_nearby, interacted 신호"
+      "summary": "InteractableBase 클래스 생성 — Area2D 상속, is_player_nearby, interacted 신호",
+      "completed_at": "2026-06-12T09:47:38+0900"
     },
     {
       "step": 1,
