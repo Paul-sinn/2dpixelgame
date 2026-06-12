@@ -21,7 +21,10 @@
     {
       "step": 2,
       "name": "quest-ui",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-06-12T14:05:42+0900",
+      "summary": "QuestToast UI 생성 — 우상단 알림, quest_started/completed 신호 수신, tween 페이드아웃",
+      "completed_at": "2026-06-12T14:08:45+0900"
     }
   ],
   "created_at": "2026-06-12T14:02:04+0900"
