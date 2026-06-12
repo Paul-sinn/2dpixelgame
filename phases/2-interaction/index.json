@@ -2,9 +2,28 @@
   "project": "Last Station",
   "phase": "2-interaction",
   "steps": [
-    { "step": 0, "name": "interactable-base", "status": "pending" },
-    { "step": 1, "name": "e-key-input", "status": "pending" },
-    { "step": 2, "name": "dialogue-box-ui", "status": "pending" },
-    { "step": 3, "name": "dialogue-manager", "status": "pending" }
-  ]
+    {
+      "step": 0,
+      "name": "interactable-base",
+      "status": "completed",
+      "started_at": "2026-06-12T09:45:57+0900",
+      "summary": "InteractableBase 클래스 생성 — Area2D 상속, is_player_nearby, interacted 신호"
+    },
+    {
+      "step": 1,
+      "name": "e-key-input",
+      "status": "pending"
+    },
+    {
+      "step": 2,
+      "name": "dialogue-box-ui",
+      "status": "pending"
+    },
+    {
+      "step": 3,
+      "name": "dialogue-manager",
+      "status": "pending"
+    }
+  ],
+  "created_at": "2026-06-12T09:45:57+0900"
 }
