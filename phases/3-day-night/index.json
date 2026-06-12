@@ -2,7 +2,18 @@
   "project": "Last Station",
   "phase": "3-day-night",
   "steps": [
-    { "step": 0, "name": "time-manager", "status": "pending" },
-    { "step": 1, "name": "day-night-overlay", "status": "pending" }
-  ]
+    {
+      "step": 0,
+      "name": "time-manager",
+      "status": "completed",
+      "started_at": "2026-06-12T13:53:18+0900",
+      "summary": "TimeManager 구현 — 4단계 자동 전환(120s), phase_changed/day_changed 신호"
+    },
+    {
+      "step": 1,
+      "name": "day-night-overlay",
+      "status": "pending"
+    }
+  ],
+  "created_at": "2026-06-12T13:53:18+0900"
 }
