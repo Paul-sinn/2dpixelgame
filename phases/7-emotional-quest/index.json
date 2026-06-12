@@ -1,0 +1,9 @@
+{
+  "project": "Last Station",
+  "phase": "7-emotional-quest",
+  "steps": [
+    { "step": 0, "name": "night-passenger-npc", "status": "pending" },
+    { "step": 1, "name": "quest-strawberry-jam", "status": "pending" },
+    { "step": 2, "name": "village-hint-dialogues", "status": "pending" }
+  ]
+}

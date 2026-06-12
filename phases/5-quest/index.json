@@ -1,0 +1,9 @@
+{
+  "project": "Last Station",
+  "phase": "5-quest",
+  "steps": [
+    { "step": 0, "name": "quest-data-schema", "status": "pending" },
+    { "step": 1, "name": "quest-manager", "status": "pending" },
+    { "step": 2, "name": "quest-ui", "status": "pending" }
+  ]
+}

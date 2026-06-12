@@ -1,0 +1,8 @@
+{
+  "project": "Last Station",
+  "phase": "3-day-night",
+  "steps": [
+    { "step": 0, "name": "time-manager", "status": "pending" },
+    { "step": 1, "name": "day-night-overlay", "status": "pending" }
+  ]
+}

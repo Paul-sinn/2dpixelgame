@@ -1,0 +1,9 @@
+{
+  "project": "Last Station",
+  "phase": "0-project-setup",
+  "steps": [
+    { "step": 0, "name": "folder-structure", "status": "pending" },
+    { "step": 1, "name": "godot-project-config", "status": "pending" },
+    { "step": 2, "name": "autoload-skeletons", "status": "pending" }
+  ]
+}

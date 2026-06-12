@@ -1,0 +1,14 @@
+{
+  "phases": [
+    { "dir": "0-project-setup", "status": "pending" },
+    { "dir": "1-player-movement", "status": "pending" },
+    { "dir": "2-interaction", "status": "pending" },
+    { "dir": "3-day-night", "status": "pending" },
+    { "dir": "4-npc-dialogue", "status": "pending" },
+    { "dir": "5-quest", "status": "pending" },
+    { "dir": "6-farming", "status": "pending" },
+    { "dir": "7-emotional-quest", "status": "pending" },
+    { "dir": "8-station-repair", "status": "pending" },
+    { "dir": "9-save-load", "status": "pending" }
+  ]
+}

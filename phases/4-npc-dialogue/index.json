@@ -1,0 +1,9 @@
+{
+  "project": "Last Station",
+  "phase": "4-npc-dialogue",
+  "steps": [
+    { "step": 0, "name": "npc-base", "status": "pending" },
+    { "step": 1, "name": "npc-scene", "status": "pending" },
+    { "step": 2, "name": "dialogue-json-data", "status": "pending" }
+  ]
+}

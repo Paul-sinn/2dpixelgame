@@ -1,0 +1,9 @@
+{
+  "project": "Last Station",
+  "phase": "1-player-movement",
+  "steps": [
+    { "step": 0, "name": "player-scene", "status": "pending" },
+    { "step": 1, "name": "player-controller", "status": "pending" },
+    { "step": 2, "name": "camera-follow", "status": "pending" }
+  ]
+}

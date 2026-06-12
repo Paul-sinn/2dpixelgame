@@ -1,0 +1,9 @@
+{
+  "project": "Last Station",
+  "phase": "6-farming",
+  "steps": [
+    { "step": 0, "name": "crop-data", "status": "pending" },
+    { "step": 1, "name": "crop-system", "status": "pending" },
+    { "step": 2, "name": "farming-interaction", "status": "pending" }
+  ]
+}
