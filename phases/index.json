@@ -37,7 +37,8 @@
     },
     {
       "dir": "7-emotional-quest",
-      "status": "pending"
+      "status": "error",
+      "failed_at": "2026-06-12T14:16:48+0900"
     },
     {
       "dir": "8-station-repair",
