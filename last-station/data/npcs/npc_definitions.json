@@ -1,0 +1,6 @@
+{
+  "npcs": [
+    { "id": "old_man", "name": "마을 노인", "location": "village", "night_only": false },
+    { "id": "night_passenger_01", "name": "낯선 승객", "location": "station", "night_only": true }
+  ]
+}

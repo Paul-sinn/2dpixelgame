@@ -21,7 +21,10 @@
     {
       "step": 2,
       "name": "dialogue-json-data",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-06-12T14:00:35+0900",
+      "summary": "대화 JSON 작성 — old_man(아들 힌트), night_passenger_01(딸기잼 요청), npc_definitions.json",
+      "completed_at": "2026-06-12T14:01:25+0900"
     }
   ],
   "created_at": "2026-06-12T13:57:16+0900"
