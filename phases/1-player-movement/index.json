@@ -21,7 +21,10 @@
     {
       "step": 2,
       "name": "camera-follow",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-06-12T09:44:46+0900",
+      "summary": "Camera2D를 Player 자식으로 추가 (스무딩 off), World.tscn 생성 및 Player 인스턴스 배치",
+      "completed_at": "2026-06-12T09:45:27+0900"
     }
   ],
   "created_at": "2026-06-12T09:41:34+0900"

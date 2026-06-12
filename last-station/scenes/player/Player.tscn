@@ -21,3 +21,10 @@ shape = SubResource("RectangleShape2D_body")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea"]
 shape = SubResource("CircleShape2D_interact")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+enabled = true
+zoom = Vector2(1, 1)
+position_smoothing_enabled = false
+drag_horizontal_enabled = false
+drag_vertical_enabled = false
