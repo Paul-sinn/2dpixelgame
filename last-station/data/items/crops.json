@@ -1,0 +1,13 @@
+{
+  "crops": [
+    {
+      "id": "strawberry",
+      "name": "딸기",
+      "growth_days": 3,
+      "stages": ["씨앗", "새싹", "꽃", "수확 가능"],
+      "harvest_item": "strawberry",
+      "harvest_count": 3,
+      "needs_water_per_day": true
+    }
+  ]
+}

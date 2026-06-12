@@ -2,8 +2,23 @@
   "project": "Last Station",
   "phase": "6-farming",
   "steps": [
-    { "step": 0, "name": "crop-data", "status": "pending" },
-    { "step": 1, "name": "crop-system", "status": "pending" },
-    { "step": 2, "name": "farming-interaction", "status": "pending" }
-  ]
+    {
+      "step": 0,
+      "name": "crop-data",
+      "status": "completed",
+      "started_at": "2026-06-12T14:08:56+0900",
+      "summary": "crops.json 작성 — 딸기(3일 성장, 물 필요, 3개 수확)"
+    },
+    {
+      "step": 1,
+      "name": "crop-system",
+      "status": "pending"
+    },
+    {
+      "step": 2,
+      "name": "farming-interaction",
+      "status": "pending"
+    }
+  ],
+  "created_at": "2026-06-12T14:08:56+0900"
 }
