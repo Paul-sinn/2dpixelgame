@@ -13,7 +13,9 @@
     {
       "step": 1,
       "name": "quest-manager",
-      "status": "pending"
+      "status": "completed",
+      "started_at": "2026-06-12T14:03:40+0900",
+      "summary": "QuestManager 구현 — JSON 로드, start/update/complete, quest_started/completed 신호"
     },
     {
       "step": 2,
